@@ -1,3 +1,8 @@
+import { type ReactNode } from 'react';
+import { v4 } from "uuid";
+
+import {type Car} from "./types";
+
 import "./styles.css";
 
 function Homework_06() {
