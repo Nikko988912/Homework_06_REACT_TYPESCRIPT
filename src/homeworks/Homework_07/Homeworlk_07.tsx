@@ -3,11 +3,11 @@ import Feedback from "components/Feedback/Feedback";
 import "./styles.css";
 
 function Homework_07() {
-  const [like, setLike] = useState(0);
-  const [dislike, setDislike] = useState(0);
+  const [like, setLike] = useState<number>(0);
+  const [dislike, setDislike] = useState<number>(0);
 
-  const onLike = () => setLike((prev) => prev + 1);
-  const onDislike = () => setDislike((prev) => prev - 1);
+  const onLike = () => setLike((prev:number) => prev + 1);
+  const onDislike = () => setDislike((prev:number) => prev - 1);
   const onReset = () => {
     setLike(0);
     setDislike(0);
